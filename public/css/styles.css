@@ -756,23 +756,24 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width:1200px) {
+
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .hero-media {
+    order: -1;
+  }
+
+}
+
 @media (max-width: 910px) {
 
   .site-header--home .container {
     flex-wrap: wrap;
-  }
-
-  .logo .logo-mark {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto;
-    gap: 12px;
-    max-width: 100%;
-    /* display: block;
-    height: auto;
-    margin-inline: auto;
-    flex-shrink: 0; */
+    padding-top: 16px;
+    padding-bottom: 16px;
   }
 
   .site-header--home .nav-links a {
@@ -785,15 +786,6 @@ img {
     flex-wrap: wrap;
     gap: 0;
   }
-
-}
-
-.hero-inner {
-  flex-direction: column;
-}
-
-.hero-media {
-  order: -1;
 }
 
 
