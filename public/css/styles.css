@@ -674,6 +674,10 @@ img {
   margin-bottom: 20px;
 }
 
+.honey {
+  display: none;
+}
+
 .contact-form textarea {
   min-height: 160px;
   resize: vertical;
@@ -714,6 +718,7 @@ img {
   color: var(--ink-soft);
   margin: 0;
 }
+
 
 /* Footer */
 
