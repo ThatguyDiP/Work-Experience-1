@@ -649,6 +649,9 @@ img {
 }
 
 /* Contact */
+.honey {
+  display: none;
+}
 
 .contact-layout {
   display: grid;
