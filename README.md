@@ -8,12 +8,14 @@ This repo is just the marketing site: Home, Features, Pricing, About and Contact
 
 You need Node 24 (there's an `.nvmrc`, so `nvm use` will pick it up). Run the below whilst in this repository.
 
+Copy .env.example to .env and set SUBMISSION_SECRET to your own random value before running npm start.
+
 ```bash
 npm install
 npm start
 ```
 
-The site runs at http://localhost:3000.
+The site runs at <http://localhost:3000>.
 
 ## How it fits together
 
@@ -28,7 +30,7 @@ data/              Local contact form submissions (git-ignored)
 
 The contact form posts to `POST /contact`. The server checks the fields and hands the submission to `sendToSupport()` in `server/support.js`.
 
-In production `sendToSupport()` emails support@calicomedia.co. Locally it appends one JSON line per submission to `data/submissions.jsonl` and logs it to the console instead, so you can see exactly what support would receive:
+In production `sendToSupport()` emails <support@calicomedia.co>. Locally it appends one JSON line per submission to `data/submissions.jsonl` and logs it to the console instead, so you can see exactly what support would receive:
 
 ## Contributing
 

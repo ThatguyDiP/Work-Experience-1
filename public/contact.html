@@ -38,6 +38,12 @@
     <section class="section">
       <div class="container contact-layout">
         <form class="contact-form" id="contact-form" action="/contact" method="post">
+          <input type="hidden" id="issuedAt" name="issuedAt">
+          <input type="hidden" id="signature" name="signature">
+          <div class="honey">
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
           <label for="name">Your name</label>
           <input type="text" id="name" name="name" required>
 
